@@ -1,0 +1,223 @@
+---
+---
+
+html {
+    font-size: 100%;
+}
+
+body {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 1.125rem;
+    color: #DDDDDD;
+    background-color: #181A1B;
+    max-width: 900px;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 36px;
+    margin-bottom: 36px;
+}
+
+a {
+    color: #1ECBE1;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #FFA500;
+    text-decoration: underline;
+}
+
+img {
+    display: block;
+    max-width: 96%;
+    max-height: 70vh;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Code Block and Inline Code */
+
+code {
+  font-family: 'Google Sans Code', monospace;
+  font-size: 87.5%;
+  padding: 0.125rem 0.25rem;
+  color: #c7254e;            /* 赤系の文字 */
+  background-color: #f9f2f4; /* 薄いピンクの背景 */
+  border-radius: 0.25rem;
+}
+
+pre code {
+  font-size: inherit;
+  color: inherit;
+  padding: 0;
+  background-color: transparent;
+  border-radius: 0;
+}
+
+pre {
+  font-size: 0.875rem;
+  line-height: 1.5em;
+  padding: 0.59375rem;
+  border-radius: 0.25rem;
+  overflow: auto;
+}
+
+.highlight pre {
+  border: none;
+  background: none;
+  margin: 0;
+}
+
+.highlight > pre {
+  background-image: linear-gradient(
+    rgba(0,0,0,0.03), rgba(0,0,0,0.03) 1.5em, rgba(0,0,0,0.02) 1.5em, rgba(0,0,0,0.02) 3em);
+  background-size: auto 3em;
+  background-position-y: 0.625rem;
+  border: 1px solid rgba(0,0,0,0.1);
+  border-left: 0.4375rem solid #444;
+}
+
+/* Table */
+
+table {
+  border-collapse: collapse;
+  line-height: 1.5;
+  padding: 0;
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+table tr {
+  border-top: 1px solid #cccccc;
+  background-color: #404040;
+  margin: 0;
+  padding: 0;
+}
+table tr:nth-child(2n) {
+  background-color: #505050;
+}
+table tr th {
+  font-weight: bold;
+  border: 1px solid #cccccc;
+  text-align: left;
+  margin: 0;
+  padding: 0.375rem 0.8125rem;
+}
+table tr td {
+  border: 1px solid #cccccc;
+  color: #dddddd;
+  text-align: left;
+  margin: 0;
+  padding: 0.375rem 0.8125rem;
+}
+table tr th :first-child,
+table tr td :first-child {
+  margin-top: 0;
+}
+table tr th :last-child,
+table tr td :last-child {
+  margin-bottom: 0;
+}
+
+/* Header */
+
+.navheader-container {
+    margin-bottom: 20px;
+}
+
+.navheader-title {
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 2.25rem;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #DDDDDD;
+}
+
+.navheader-title:hover {
+    color: #FFA500;
+    text-decoration: none;
+}
+
+/* Footer */
+
+.footer {
+    margin-top: 20px;
+}
+
+.footer-content > p {
+    text-align: center;
+}
+
+/* Pager */
+
+.pagination {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    padding-left: 0;
+    margin-top: 4rem;
+}
+
+.page-item.next {
+    margin-left: auto;
+}
+
+.page-link {
+    color: #DDDDDD;
+}
+
+.page-link:hover {
+    color: #FFA500;
+    text-decoration: underline;
+}
+
+/* Home */
+
+.post-preview {
+    height: 10rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.post-info-section {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.post-title {
+    color: #DDDDDD;
+    text-decoration: none;
+}
+
+.post-title:hover {
+    color: #FFA500;
+    text-decoration: underline;
+}
+
+.post-title > h2 {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.post-meta {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.post-image {
+    margin-top: auto;
+    margin-bottom: auto;
+}
+
+.post-image img {
+    max-height: 8rem;
+}
+
+/* Page */
+
+.page-title {
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-top: 16px;
+    margin-bottom: 20px;
+}

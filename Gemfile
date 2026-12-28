@@ -2,11 +2,10 @@
 
 source "https://rubygems.org"
 
-gemspec
+# gem "rails"
+gem "jekyll", "~> 4.4.1"
+gem 'jekyll-paginate', '~> 1.1.0'
+gem 'jektex', '~> 0.2.0'
+gem "rouge", "~> 4.7.0"
 
-
-gem "webrick", "~> 1.7"
-
-gem "tzinfo", "~> 2.0"
-
-gem "tzinfo-data", "~> 1.2022"
+gem "bigdecimal"

@@ -1,5 +1,53 @@
 ---
-layout: home
-title: Yourein's Desktop.ini
-subtitle: すべての記事
+layout: base
+title: Home
 ---
+
+{% assign posts = paginator.posts | default: site.posts %}
+
+<div class="posts-list">
+  {% for post in posts %}
+  <article class="post-preview">
+
+    {%- capture thumbnail -%}
+      {% if post.thumbnail-img %}
+        {{ post.thumbnail-img }}
+      {% endif %}
+    {% endcapture %}
+    {% assign thumbnail=thumbnail | strip %}
+
+    <div class="post-info-section">
+        <a class="post-title" href="{{ post.url | absolute_url }}">
+            <h2>{{ post.title | strip_html }}</h2>
+        </a>
+        <p class="post-meta">
+        {% assign date_format = "%Y年%-m月%-d日" %}
+        {{ post.date | date: date_format }}
+        </p>
+    </div>
+
+    {% if thumbnail != "" %}
+    <div class="post-image">
+      <a href="{{ post.url | absolute_url }}" aria-label="Thumbnail">
+        <img src="{{ thumbnail | absolute_url }}" alt="Post thumbnail">
+      </a>
+    </div>
+    {% endif %}
+   </article>
+  {% endfor %}
+</div>
+
+{% if paginator.total_pages > 1 %}
+<ul class="pagination main-pager">
+  {% if paginator.previous_page %}
+  <li class="page-item previous">
+    <a class="page-link" href="{{ paginator.previous_page_path | absolute_url }}">&larr; 新しい記事</a>
+  </li>
+  {% endif %}
+  {% if paginator.next_page %}
+  <li class="page-item next">
+    <a class="page-link" href="{{ paginator.next_page_path | absolute_url }}">古い記事 &rarr;</a>
+  </li>
+  {% endif %}
+</ul>
+{% endif %}
