@@ -1,0 +1,22 @@
+plugins:
+  - jekyll-paginate
+  - jektex
+
+paginate: 10
+
+permalink: /:year-:month-:day-:title/
+
+mobile-theme-col: "#E78128"
+
+highlighter: rouge
+markdown: kramdown
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+jektex:
+  katex_options:
+    trust: false
+    output: htmlAndMathml
+    strict: warn

@@ -1,0 +1,19 @@
+---
+common-css:
+  - "/assets/css/common.css"
+  - "/assets/css/code.css"
+---
+
+<!DOCTYPE html>
+<html lang="ja">
+    {% include htmlhead.html %}
+<body>
+    {% include pageheader.html %}
+
+    <hr>
+
+    {{ content }}
+
+    {% include htmlfoot.html %}
+</body>
+</html>
