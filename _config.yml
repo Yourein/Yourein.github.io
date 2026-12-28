@@ -9,6 +9,7 @@ paginate: 10
 permalink: /:year-:month-:day-:title/
 
 mobile-theme-col: "#E78128"
+avatar: "assets/img/avatar.jpeg"
 
 highlighter: rouge
 markdown: kramdown
