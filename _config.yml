@@ -1,3 +1,5 @@
+url: "https://blog.yourein.net"
+
 plugins:
   - jekyll-paginate
   - jektex
